@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Advinhação</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="programa.js"></script>
+</head>
+<body>
+    <h1>Jogo da Adivinhação de Números</h1>
+    <main>
+        <p>O seu computador está pensando em um número agora. Será que você consegue advinhá-lo?</p>
+        <p>Esse número é inteiro e está entre 0 e 100.</p><br>
+        <p>Você tem 5 chances para tentar adivinhar.</p><br>
+
+        <label id="chute">Qual o seu chute?</label><br><br>
+        <input type="number" placeholder="???" id="numeroChutado">
+        
+        <br><br><button id="botaoChutar" onclick="advinha()">Chutar</button><br>
+
+        <br><p id="resultado"></p>
+        <p id="chances"></p>
+    </main>
+    <footer>
+        <p>Exercício do Módulo 6 do Curso de Programação da EBAC</p>
+    </footer>
+</body>
+</html>
